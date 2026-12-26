@@ -1,4 +1,8 @@
-# Praansu Karmacharya
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Praansu/Praansu/main/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Praansu/Praansu/main/header-light.svg">
+  <img alt="Praansu Karmacharya, ML/AI engineering, Kathmandu Nepal" src="https://raw.githubusercontent.com/Praansu/Praansu/main/header-light.svg">
+</picture>
 
 > I build ML models and the products around them.
 > Things break. I fix them. I ship what works.
@@ -16,8 +20,10 @@ Portfolio: [praansu.github.io](https://praansu.github.io) · Email: praansu12@gm
 ## Featured work
 
 - **[Small Agent Reliability](https://github.com/Praansu/small-agent-reliability)** —
-  Testing whether 3B–9B open-source models can actually work as agents. Fourteen tasks;
-  they kept breaking in weird ways, so the repo documents the failures, not just the wins.
+  Can 1B–9B open-source models actually work as agents? 45 tasks (31 capability, 14
+  reliability), nine models, about 855 trials. Headline result: bigger was not more
+  reliable. Qwen2.5-Coder 7B scored 85% composite reliability, Gemma2 9B scored 15%.
+  Full tables in the repo's RESULTS.md.
   `Python · LLM eval · tool-calling`
 
 - **[nnU-Net Road Crack Segmentation](https://github.com/Praansu/nnunet-road-cracks)** —
@@ -32,13 +38,15 @@ Portfolio: [praansu.github.io](https://praansu.github.io) · Email: praansu12@gm
   `Python · FastAPI · ChromaDB · SSE`
 
 - **[Vehicle Image Classifier](https://github.com/Praansu/vehicle-image-classifier)** —
-  PyTorch ResNet-18 sorting bus, car, bike and truck at around 90% on a 400-image set I
-  labelled myself (with my own labelling tool). Served behind FastAPI, containerized.
+  PyTorch ResNet-18 sorting bus, car, motorcycle and truck, served behind a FastAPI API.
+  Honest note: re-running the released weights on my labelled set gives 50.4%, so the repo
+  now publishes the confusion matrix instead of the original training-split number.
   `PyTorch · ResNet-18 · FastAPI · Docker`
 
 - **[ParkX](https://github.com/Praansu/ParkX)** —
-  Smart parking across ESP32, FastAPI and a dashboard. Local Ollama chatbot with Groq
-  fallback, guardrailed to parking questions only.
+  Smart parking across ESP32 sensors, a FastAPI backend and a live dashboard, with tests.
+  The chatbot runs on local Ollama with Groq fallback. No guardrails on it yet, and the
+  repo says so.
   `ESP32 · FastAPI · Ollama · Groq`
 
 - **[PDF Chat RAG](https://github.com/Praansu/pdf-chat-rag)** —
@@ -48,32 +56,31 @@ Portfolio: [praansu.github.io](https://praansu.github.io) · Email: praansu12@gm
 
 - **[Health Guard ML](https://github.com/Praansu/health-guard-ml)** —
   Heart-disease prediction with XGBoost + SHAP so the model explains itself.
-  Still an honest work in progress.
+  Single-split accuracy 0.87, cross-validated 0.79. Numbers in the repo.
   `XGBoost · SHAP · scikit-learn`
 
 - **[Demand Predictor ML](https://github.com/Praansu/demand-predictor-ml)** —
   Parking-occupancy forecasting: synthetic data, lag/rolling/cyclical features, and a
-  Linear vs Random Forest vs XGBoost comparison.
+  Linear vs Random Forest vs XGBoost comparison. XGBoost reached R² 0.94 on a
+  chronological split after I found and fixed a feature-leakage bug (written up in the repo).
   `Python · scikit-learn · XGBoost`
 
-Also: [Eco-Verda](https://github.com/Praansu/eco-verda) (a Next.js store I built to learn
-the stack properly — Stripe webhooks took two attempts), a
-[vehicle labelling tool](https://github.com/Praansu/vehicle-labeling-tool),
+- **[Eco-Verda](https://github.com/Praansu/eco-verda)** —
+  Full-stack eco store in Next.js, TypeScript and Prisma: auth, database cart, orders,
+  and Stripe checkout with a signed webhook. Live demo at
+  [eco-verda.vercel.app](https://eco-verda.vercel.app) (payments run in demo mode
+  until Stripe keys are added).
+  `Next.js · TypeScript · Prisma · PostgreSQL · Stripe`
+
+Also: a [vehicle labelling tool](https://github.com/Praansu/vehicle-labeling-tool),
 a [QGIS batch extraction pipeline](https://github.com/Praansu/qgis-batch-extraction),
 and a [career stability analyser](https://github.com/Praansu/career-stability-analyzer).
-
-## Research & experiments
-
-- **small-agent-reliability** — can small models (3B–9B) work as agents? Behavioral
-  testing across 14 tasks, with the failures written up.
-- **health-guard-ml** — interpretable heart-disease prediction (XGBoost + SHAP).
-- **demand-predictor-ml** — time-series forecasting experiments on parking occupancy.
 
 ## Tech stack
 
 - **Languages:** Python, TypeScript, Java, C++
 - **ML:** PyTorch, XGBoost, scikit-learn, SHAP, OpenCV, nnU-Net
-- **LLM / agents:** RAG, ChromaDB, LangChain, tool-calling, Ollama, Groq
+- **LLM / agents:** RAG, ChromaDB, custom ReAct agent loops, tool-calling, Ollama, Groq
 - **Backend & web:** FastAPI, Flask, Next.js, Prisma, Streamlit
 - **Hardware & data:** ESP32, Docker, SQLite, Pandas / NumPy, QGIS
 
