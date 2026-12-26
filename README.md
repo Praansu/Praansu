@@ -43,11 +43,11 @@ a [QGIS batch extraction pipeline](https://github.com/Praansu/qgis-batch-extract
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python · TypeScript |
-| ML | PyTorch · XGBoost · OpenCV · nnU-Net |
-| LLM / agents | RAG · ChromaDB · tool-calling · Groq |
-| Backend & web | FastAPI · Next.js · Prisma |
-| Hardware & infra | ESP32 · PostgreSQL · SQLite · Docker |
+| Languages | Python · JavaScript · TypeScript · Java · HTML · CSS |
+| ML | PyTorch · XGBoost · scikit-learn · SHAP · OpenCV · nnU-Net |
+| LLM / agents | RAG · ChromaDB · tool-calling · Ollama · Groq |
+| Backend & web | FastAPI · Next.js · Prisma · PostgreSQL |
+| Hardware & infra | ESP32 · Docker · SQLite |
 
 ---
 
