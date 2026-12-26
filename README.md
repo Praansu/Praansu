@@ -11,9 +11,9 @@ I'm Praansu, a CS student at Islington College, Kathmandu (class of 2028). I wor
 whole stack: PyTorch training loops, RAG pipelines and agent tool-calling on the ML side,
 FastAPI and Next.js on the product side, and the odd ESP32 when hardware gets involved.
 
-Before coding full-time I taught myself deep learning from scratch and kept building until
-something worked. Most of what's below is that process, in public: real numbers, including
-the ones that came out worse than I hoped.
+I taught myself deep learning from scratch and kept building until something worked.
+Most of what's below is that process, in public: real numbers, including the ones that
+came out worse than I hoped.
 
 **Portfolio:** [praansu.github.io](https://praansu.github.io) · **Email:** praansu12@gmail.com
 
@@ -43,11 +43,11 @@ a [QGIS batch extraction pipeline](https://github.com/Praansu/qgis-batch-extract
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python · TypeScript · Java · C++ |
-| ML | PyTorch · XGBoost · scikit-learn · SHAP · OpenCV · nnU-Net |
-| LLM / agents | RAG · ChromaDB · custom ReAct loops · tool-calling · Ollama · Groq |
-| Backend & web | FastAPI · Flask · Next.js · Prisma · Streamlit |
-| Hardware & data | ESP32 · Docker · SQLite · Pandas / NumPy · QGIS |
+| Languages | Python · TypeScript |
+| ML | PyTorch · XGBoost · OpenCV · nnU-Net |
+| LLM / agents | RAG · ChromaDB · tool-calling · Groq |
+| Backend & web | FastAPI · Next.js · Prisma |
+| Hardware & infra | ESP32 · PostgreSQL · SQLite · Docker |
 
 ---
 
